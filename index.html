@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="planner">
+
+        <header>
+            <div>
+                <p class="tag">YOUR PERSONAL SPACE</p>
+                <h1>Daily Planner <span>✦</span></h1>
+                <p>Plan your day. Achieve your goals.</p>
+            </div>
+            <div class="date-box">
+                <span>✿</span>
+                Stay Productive
+            </div>
+        </header>
+
+        <section class="welcome">
+            <h2>Make Today Count!</h2>
+            <p>Small steps lead to big achievements.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3 id="totalCount">0</h3>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="completedCount">0</h3>
+                <p>Completed</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="pendingCount">0</h3>
+                <p>Pending</p>
+            </div>
+        </section>
+
+        <section class="task-section">
+
+            <h2>My Tasks</h2>
+            <p class="description">What would you like to accomplish today?</p>
+
+            <div class="input-area">
+                <input type="text" id="taskInput"
+                placeholder="Enter your task here...">
+
+                <button id="addBtn">+ Add Task</button>
+            </div>
+
+            <div class="filters">
+                <button class="filter active" data-filter="all">All</button>
+                <button class="filter" data-filter="pending">Pending</button>
+                <button class="filter" data-filter="completed">Completed</button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <p id="emptyMessage">No tasks here. Add something to get started! ✨</p>
+
+        </section>
+
+        <footer>
+            Believe in yourself and keep going! ♡
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
